@@ -1,0 +1,2 @@
+# Kod.pyy
+Nbjj
